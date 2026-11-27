@@ -131,7 +131,7 @@
 </style><style id="v418-timer-style">
 #gameElapsedTimer{position:absolute;right:6px;top:56px;z-index:12;background:#f6fbffde;border:1px solid #7c9db9;border-radius:5px;padding:4px 9px;font:700 17px ui-monospace,Consolas,monospace;letter-spacing:1px;color:#19364e;min-width:112px;text-align:center;pointer-events:none}
 @media(max-width:760px){#gameElapsedTimer{top:40px;font-size:12px;min-width:85px;padding:3px 5px}}
-</style><div class="layout"><section class="storagePanel"><div id="storageWrap" style="position:relative;width:100%;aspect-ratio:1"><header class="gameMainHeading">8088立体パズル</header><canvas id="storageView" aria-label="WebGL収納box"></canvas><svg id="storageOriginLayer" class="originMarkerLayer"></svg></div><div class="boxBottomTitle">収納(storage)BOX</div><div class="storageCaption">収納したブロックを表示します。</div></section><div class="leftActionColumn" aria-label="収納操作と重要ボタン"><button id="ansRemainButton" class="leftActionControl" type="button">Ans. remain<span class="pedSignal" aria-label="残り解答の信号"><span class="pedLamp pedRed" id="remainRedLamp"><span class="pedPerson pedStop">●</span></span><span class="pedLamp pedBlue" id="remainBlueLamp"><span class="pedPerson pedWalk">●</span><span id="ansRemainValue" class="pedCount">？</span></span></span></button><button id="placeBlock" class="flowMark" type="button" title="収納boxへ入れる">←</button><div id="overlapNotice" role="status" aria-live="polite">重なっています</div></div><div class="centerPanel"><div class="stage"><canvas id="view"></canvas><button id="gameStartButton" type="button">ゲーム開始</button><div id="gameElapsedTimer" role="timer" aria-label="経過時間（時・分・秒）">00-00-00</div><svg id="turnOverlay" class="turnOverlay" aria-label="面上の回転ボタン"></svg><svg id="moveOriginLayer" class="originMarkerLayer"></svg><div class="faceHelp">目に最も近い頂点を黒点で表示。3本の稜線の中点（青点）を基準に、少し離した各2本の矢印<br>ブロック自体には矢印を表示しません</div><div id="turnInfo" style="position:absolute;left:8px;top:8px;background:#ffffffdd;padding:5px 8px;font:13px system-ui;border-radius:4px;pointer-events:none">回転記録：まだありません</div><div class="status" id="status">WebGL起動中</div><div id="sameKindNumber" title="同種解答組番号-組内番号">--- --</div><div class="movingCornerActions"><button id="basePositionButton" class="leftActionControl" type="button">視線を戻す<small>(reset view)</small></button><button id="helpButton" class="leftActionControl" type="button">help</button></div></div><div class="boxBottomTitle">移動(moving)BOX</div></div><button id="returnBlock" class="flowMark" type="button" title="移動boxのブロックをブロック群へ戻す" aria-label="ブロック群へ戻す">→</button><section class="palettePanel"><div class="panelTitle">ブロック群（7色）</div><div id="blockButtons" class="row"></div><div class="paletteHint">形と色を確認して選択。収納済みは薄く表示。</div></section></div><section id="referenceNotes" aria-label="バージョン情報"><div class="integrationNote">v421：完成履歴に最短時間を追加</div></section><details class="controlDetails" id="helpDetails"><summary>v316eの移動・視線・回転補助操作を開く</summary><div class="side"><div class="title">v316eの補助操作（回転本体は変更なし）</div><div class="title">ブロックの平行移動（1ピースずつ）</div>
+</style><div class="layout"><section class="storagePanel"><div id="storageWrap" style="position:relative;width:100%;aspect-ratio:1"><header class="gameMainHeading">8088立体パズル</header><canvas id="storageView" aria-label="WebGL収納box"></canvas><svg id="storageOriginLayer" class="originMarkerLayer"></svg></div><div class="boxBottomTitle">収納(storage)BOX</div><div class="storageCaption">収納したブロックを表示します。</div></section><div class="leftActionColumn" aria-label="収納操作と重要ボタン"><button id="ansRemainButton" class="leftActionControl" type="button">Ans. remain<span class="pedSignal" aria-label="残り解答の信号"><span class="pedLamp pedRed" id="remainRedLamp"><span class="pedPerson pedStop">●</span></span><span class="pedLamp pedBlue" id="remainBlueLamp"><span class="pedPerson pedWalk">●</span><span id="ansRemainValue" class="pedCount">？</span></span></span></button><button id="placeBlock" class="flowMark" type="button" title="収納boxへ入れる">←</button><div id="overlapNotice" role="status" aria-live="polite">重なっています</div></div><div class="centerPanel"><div class="stage"><canvas id="view"></canvas><button id="gameStartButton" type="button">ゲーム開始</button><div id="gameElapsedTimer" role="timer" aria-label="経過時間（時・分・秒）">00-00-00</div><svg id="turnOverlay" class="turnOverlay" aria-label="面上の回転ボタン"></svg><svg id="moveOriginLayer" class="originMarkerLayer"></svg><div class="faceHelp">目に最も近い頂点を黒点で表示。3本の稜線の中点（青点）を基準に、少し離した各2本の矢印<br>ブロック自体には矢印を表示しません</div><div id="turnInfo" style="position:absolute;left:8px;top:8px;background:#ffffffdd;padding:5px 8px;font:13px system-ui;border-radius:4px;pointer-events:none">回転記録：まだありません</div><div class="status" id="status">WebGL起動中</div><div id="sameKindNumber" title="同種解答組番号-組内番号">--- --</div><div class="movingCornerActions"><button id="basePositionButton" class="leftActionControl" type="button">視線を戻す<small>(reset view)</small></button><button id="helpButton" class="leftActionControl" type="button">help</button></div></div><div class="boxBottomTitle">移動(moving)BOX</div></div><button id="returnBlock" class="flowMark" type="button" title="移動boxのブロックをブロック群へ戻す" aria-label="ブロック群へ戻す">→</button><section class="palettePanel"><div class="panelTitle">ブロック群（7色）</div><div id="blockButtons" class="row"></div><div class="paletteHint">形と色を確認して選択。収納済みは薄く表示。</div></section></div><section id="referenceNotes" aria-label="バージョン情報"><div class="integrationNote">v428 prototype：アニメの試行錯誤</div></section><details class="controlDetails" id="helpDetails"><summary>v316eの移動・視線・回転補助操作を開く</summary><div class="side"><div class="title">v316eの補助操作（回転本体は変更なし）</div><div class="title">ブロックの平行移動（1ピースずつ）</div>
 <div class="row"><button data-a="mx-">X −1</button><button data-a="mx+">X ＋1</button><button data-a="my-">Y −1</button><button data-a="my+">Y ＋1</button><button data-a="mz-">Z −1</button><button data-a="mz+">Z ＋1</button></div>
 <button data-a="resetposition">位置リセット</button>
 <div id="moveInfo" class="hint">移動boxは空です。右のブロック群から選択してください。</div>
@@ -251,7 +251,7 @@ function transformPoint(p,axis,angle){
  const v=axis==='rx'?[x,y*cs-z*sn,y*sn+z*cs]:axis==='ry'?[x*cs+z*sn,y,-x*sn+z*cs]:[x*cs-y*sn,x*sn+y*cs,z];
  return v.map((q,i)=>q+pivot[i]);
 }
-let anim=null;
+let anim=null,animeFlight=null;
 function rotatedCells(cells,axis,angle){
  return cells.map(p=>transformPoint(p,axis,angle));
 }
@@ -262,7 +262,7 @@ function transformedMesh(mesh,axis,angle){
 }
 function rebuildGeometry(){
  verts=[];colors=[];lines=[];lineColors=[];pieceLines=[];pieceLineColors=[];depthVerts=[];
- const mesh=!hasActive?{positions:[],shades:[],edges:[],edgesColor:[]}:anim?(anim.kind==='shift'?translateMesh(animationMesh,anim.axis,anim.currentAmount):transformedMesh(animationMesh,anim.axis,anim.currentAngle)):solidMesh(rotationCells);
+ const mesh=(!hasActive||animeFlight)?{positions:[],shades:[],edges:[],edgesColor:[]}:anim?(anim.kind==='shift'?translateMesh(animationMesh,anim.axis,anim.currentAmount):transformedMesh(animationMesh,anim.axis,anim.currentAngle)):solidMesh(rotationCells);
  verts=mesh.positions;colors=mesh.shades;pieceLines=mesh.edges;pieceLineColors=mesh.edgesColor;
  outerBox(0,[.10,.22,.32]);
 }
@@ -572,6 +572,7 @@ function restartGameTimer(){
  document.getElementById('gameElapsedTimer').textContent='00-00-00';
 }
 function startGameTimerOnFirstBlock(){
+ if(showcaseMode!=="playing"&&showcaseMode!=="animeDone")return;
  if(gameTimerStart!==null||gameTimerFinished)return;
  gameTimerStart=Date.now();
  gameTimerInterval=setInterval(updateGameTimer,250);
@@ -583,6 +584,7 @@ function stopGameTimer(){
  if(gameTimerInterval!==null){clearInterval(gameTimerInterval);gameTimerInterval=null;}
 }
 function showCompletionNotice(){
+ if(showcaseMode!=="playing"&&showcaseMode!=="animeDone")return;
  stopGameTimer();
  const wrap=document.getElementById('storageWrap');
  if(!wrap)return;
@@ -595,18 +597,19 @@ function showCompletionNotice(){
  }
  const answerId=completedAnswerId();
  updateSameKindNumber();
- const completionCount=(answerId!==null&&!historyCountedThisGame)?recordPuzzleCompletion(answerId,helpUsedThisGame,gameTimerFinished&&gameTimerStart!==null?document.getElementById('gameElapsedTimer').textContent:null):null;
- if(answerId!==null&&!historyCountedThisGame){
+ const completionCount=(false&&answerId!==null&&!historyCountedThisGame)?recordPuzzleCompletion(answerId,helpUsedThisGame,gameTimerFinished&&gameTimerStart!==null?document.getElementById('gameElapsedTimer').textContent:null):null;
+ if(false&&answerId!==null&&!historyCountedThisGame){
   if(window.puzzleAnalytics404)window.puzzleAnalytics404('puzzle_complete',{completion_type:helpUsedThisGame?'with_help':'without_help'});
   historyCountedThisGame=true;
  }
- const count=completionCount??(answerId!==null?getPuzzleHistory()[answerId]?.n:null);
+ const count=showcaseMode==="animeDone"?null:completionCount??(answerId!==null?getPuzzleHistory()[answerId]?.n:null);
  note.textContent='完成です！！　Ans.ID='+(answerId===null?'照合なし':answerId)+(count?'　'+count+'回目の完成です！':'');
  note.style.display='block';
  celebrateUnaidedCompletion();
 }
 function placeActive(){
  if(helpBusy||anim||!hasActive)return;
+ if(showcaseMode==='anime'&&!animeReady)return;
  if(stored.some(b=>b.index===selected))return;
  const cells=rotationCells.map(c=>c.map(Math.round));
  if(cells.some(c=>c.some(v=>v<0||v>2))){alert('収納boxの範囲外です');return;}
@@ -761,8 +764,9 @@ document.getElementById('basePositionButton').addEventListener('click',()=>{
 });
 // v357: a single-click new game, without a modal confirmation.
 document.getElementById('gameStartButton').addEventListener('click',()=>{
+ animeCancel();
  restartGameTimer();
- if(window.puzzleAnalytics404)window.puzzleAnalytics404('game_start');
+ 
  helpToken++;clearTimeout(helpTimer);helpTimer=null;helpBusy=false;
  if(helpWorker){helpWorker.terminate();helpWorker=null;}
  document.getElementById('helpButton').textContent='help';
@@ -776,6 +780,7 @@ document.getElementById('gameStartButton').addEventListener('click',()=>{
  eye=[3.6,3.08,-4.2];aim([1,1,1]);orbitActive=false;syncOrbitAngles();
  drawStored();draw();
  calculateRemainSignal();
+ showcaseMode='choose'; showcaseLevel=-1; showcasePaint();
 });
 // help is wired below, after the answer-search worker definition.
 // Count complete placements compatible with blocks already stored. The moving block
@@ -1360,10 +1365,135 @@ storageCanvas.addEventListener('pointercancel',endStorageDrag);
  },true);
 })();
 
-window.addEventListener('resize',draw);act('home');})();
+window.addEventListener('resize',draw);act('home');
+
+let showcaseMode='demo',showcaseLevel=1,showcaseLast=performance.now(),showcaseNext=performance.now()+3000,showcaseOrbit=null;
+const showcaseGrids=Object.keys(answerIdTable);
+const showcasePanel=document.createElement('div');showcasePanel.id='showcaseLevels';
+showcasePanel.style.cssText='position:absolute;right:6px;top:88px;z-index:25;display:flex;flex-direction:column;gap:3px;width:56px;box-sizing:border-box';
+const showcaseStyle=document.createElement('style');showcaseStyle.textContent='@media(max-width:760px){#showcaseLevels{top:65px!important;width:42.5px!important}#showcaseLevels button{font-size:10px!important;padding:3px!important}}';document.head.append(showcaseStyle);
+document.getElementById('gameElapsedTimer').parentElement.append(showcasePanel);
+const animeButton=document.createElement('button');animeButton.type='button';animeButton.textContent='アニメ';animeButton.style.cssText='font:bold 13px system-ui;padding:4px 7px;border:1px solid #789;border-radius:4px;background:#f4f5f6;color:#172b3b';animeButton.disabled=false;showcasePanel.append(animeButton);
+const showcaseButtons=['初級','中級','上級'].map((name,i)=>{const b=document.createElement('button');b.textContent=name;b.style.cssText='font:bold 13px system-ui;padding:4px 7px;border:1px solid #789;border-radius:4px';b.onclick=()=>{if(showcaseMode!=='choose')return;showcaseLevel=i;showcaseMode='playing';showcaseSetup(i);restartGameTimer();startGameTimerOnFirstBlock();showcasePaint();};showcasePanel.append(b);return b;});
+function showcasePaint(){const animeSelected=showcaseMode==='anime'||showcaseMode==='animeDone';animeButton.disabled=showcaseMode!=='choose'&&showcaseMode!=='demo'&&showcaseMode!=='animeDone';animeButton.style.background=animeSelected?'#ffe291':'#f4f5f6';animeButton.style.color='#172b3b';animeButton.style.opacity='1';showcaseButtons.forEach((b,i)=>{const levelSelected=!animeSelected&&i===showcaseLevel;b.disabled=showcaseMode!=='choose';b.style.background=levelSelected?['#a6dfad','#ffe291','#f3b0a8'][i]:'#f4f5f6';b.style.color=levelSelected||showcaseMode==='choose'?'#172b3b':'#777';b.style.opacity='1';});}
+function showcaseSetup(level){
+ anim=null;animationMesh=null;stored.length=0;hasActive=false;rotationCells=[];selectedAxis=null;
+ const grid=showcaseGrids[Math.floor(Math.random()*showcaseGrids.length)];const order=[0,1,2,3,4,5,6];for(let i=6;i>0;i--){const j=Math.floor(Math.random()*(i+1));[order[i],order[j]]=[order[j],order[i]];}
+ const n=[6,3,0][level];for(const index of order.slice(0,n)){const cells=[];for(let k=0;k<27;k++)if(Number(grid[k])===index+1)cells.push([Math.floor(k/3)%3,Math.floor(k/9),2-k%3]);stored.push({index,cells,color:blockDefs[index].c});}
+ if(n){selected=order[n];active=blockDefs[selected];hasActive=true;rotationCells=centeredStart();captureMoveStartView();}
+ showcaseRefresh();
+}
+function showcaseRefresh(){invalidateRemain();updateRetrieveList();refreshPicker();rebuildGeometry();updateBuffers();drawStored();draw();updateSameKindNumber();calculateRemainSignal();document.querySelector('.storageCaption').textContent=`${stored.length}個収納済み（${stored.reduce((n,b)=>n+b.cells.length,0)}/27ピース）`;document.getElementById('moveInfo').textContent=showcaseMode==='demo'?'自由体験中・ゲーム開始で挑戦できます':hasActive?'ブロックを移動・回転してください':'ブロック群から選択してください';}
+function showcaseTouch(){showcaseLast=performance.now();showcaseNext=showcaseLast+30000;showcaseOrbit=null;}
+for(const type of ['pointerdown','keydown','wheel'])document.addEventListener(type,showcaseTouch,true);
+function showcaseFrame(now){requestAnimationFrame(showcaseFrame);if(showcaseMode!=='demo'){showcaseOrbit=null;return;}if(showcaseOrbit){const t=Math.min(1,(now-showcaseOrbit.start)/1800);const e=t*t*(3-2*t);orbit((e-showcaseOrbit.prev)*.65*showcaseOrbit.sign,(e-showcaseOrbit.prev)*.15);showcaseOrbit.prev=e;draw();if(t===1)showcaseOrbit=null;return;}if(now<showcaseNext||anim||helpBusy)return;showcaseNext=now+3500+Math.random()*1500;if(stored.length!==3||!hasActive){showcaseSetup(1);return;}const choice=Math.floor(Math.random()*4);if(choice===0){showcaseOrbit={start:now,prev:0,sign:Math.random()<.5?-1:1};}else if(choice===1){rotateBlock(['rx','ry','rz','rx-','ry-','rz-'][Math.floor(Math.random()*6)]);}else if(choice===2){const options=['mx+','mx-','my+','my-','mz+','mz-'].filter(a=>{const axis={mx:0,my:1,mz:2}[a.slice(0,2)],d=a.endsWith('+')?1:-1;return rotationCells.every(p=>p[axis]+d>=0&&p[axis]+d<=2);});if(options.length)moveBlock(options[Math.floor(Math.random()*options.length)]);else rotateBlock('ry');}else{const options=blockDefs.map((_,i)=>i).filter(i=>i!==selected&&!stored.some(b=>b.index===i));if(options.length){selected=options[Math.floor(Math.random()*options.length)];active=blockDefs[selected];rotationCells=centeredStart();captureMoveStartView();showcaseRefresh();}}}
+
+let animeReady=false,animeTargets=null,animeOrder=[],animeLast=0,animeRun=0,animeTimer=null,animePreview=null,animeFinish=false;
+const animeArrow=document.getElementById('placeBlock');
+const animeCSS=document.createElement('style');animeCSS.textContent='@keyframes animeBlink427{0%,100%{opacity:1}50%{opacity:.2}} .animeBlink427{animation:animeBlink427 1s infinite!important}';document.head.append(animeCSS);
+function animeCancel(){if(animeFlight){animeFlight.layer.remove();animeFlight=null;}animeRun++;clearTimeout(animeTimer);animeTimer=null;animeFinish=false;animeReady=false;animeArrow.classList.remove('animeBlink427');if(animePreview)animePreview.classList.remove('animeBlink427');animePreview=null;animeLast=0;animeOrbitTime=0;}
+// Anime only: explore legal intermediate poses before taking the shortest route.
+function animeWander(start,target){
+ let cells=start.map(p=>p.slice()),path=[],seen=new Set([keyCells(cells)]);
+ const targetKey=keyCells(target);
+ for(const kind of ['rotate','shift','rotate','shift','rotate','shift']){
+  const choices=[];
+  for(let axis=0;axis<3;axis++)for(const sign of [1,-1]){
+   const a=kind==='rotate'?'r'+'xyz'[axis]+(sign<0?'-':''):'m'+'xyz'[axis]+(sign<0?'-':'+');
+   const next=kind==='rotate'?rotatedCells(cells,a.slice(0,2),sign*Math.PI/2).map(p=>p.map(Math.round)):cells.map(p=>p.map((v,i)=>v+(i===axis?sign:0)));
+   const k=keyCells(next);
+   if(!next.every(p=>p.every(v=>v>=0&&v<=2))||seen.has(k)||k===targetKey)continue;
+   choices.push({a,next,k});
+  }
+  if(!choices.length)continue;
+  const c=choices[Math.floor(Math.random()*choices.length)];path.push(c.a);cells=c.next;seen.add(c.k);
+ }
+ const tail=helpPath(cells,target);
+ return tail===null?helpPath(start,target):path.concat(tail);
+}
+function animeNext(){
+ if(showcaseMode!=='anime')return;
+ if(!animeOrder.length){showcaseMode='animeDone';helpBusy=false;showcasePaint();showCompletionNotice();animeFinish=true;animeLast=0;const run=animeRun;animeTimer=setTimeout(()=>{if(run===animeRun&&animeFinish&&showcaseMode==='animeDone')animeButton.click();},10000);return;}
+ const next=animeOrder.pop(),previewRun=animeRun;helpBusy=true;
+ animePreview=picker.children[next];animePreview.classList.add('animeBlink427');document.getElementById('moveInfo').textContent='アニメ：次のブロックを選択中';
+ animeTimer=setTimeout(()=>{if(previewRun!==animeRun||showcaseMode!=='anime')return;animePreview.classList.remove('animeBlink427');animePreview=null;animeLoad(next);},5000);
+}
+function animeLoad(next){
+ selected=next;active=blockDefs[selected];hasActive=true;rotationCells=centeredStart();captureMoveStartView();showcaseRefresh();
+ const target=animeTargets[selected],path=animeWander(rotationCells,target),run=animeRun;
+ helpBusy=true;document.getElementById('moveInfo').textContent='アニメ：回転・シフト中';
+ if(path===null){document.getElementById('moveInfo').textContent='アニメ：経路なし。ゲーム開始で再試行してください。';return;}
+ let i=0;
+ function step(){if(run!==animeRun||showcaseMode!=='anime')return;if(anim){setTimeout(step,100);return;}
+ if(i<path.length){const a=path[i++];if(a.startsWith('m'))moveBlock(a);else rotateBlock(a);if(anim)anim.duration=1100;setTimeout(step,1800+Math.random()*500+(i%3===0?700:0));return;}
+ if(keyCells(rotationCells)!==keyCells(target)){document.getElementById('moveInfo').textContent='アニメ：座標不一致';return;}
+ helpBusy=false;animeReady=true;animeArrow.classList.add('animeBlink427');document.getElementById('moveInfo').textContent='左矢印をクリックしてください（8秒後に自動収納）';animeTimer=setTimeout(()=>{if(run===animeRun&&animeReady&&showcaseMode==='anime')animeArrow.click();},8000);}
+ setTimeout(step,1200);
+}
+function animeStart(midway=false){
+ if(!['choose','demo','animeDone'].includes(showcaseMode))return;
+ animeCancel();helpToken++;clearTimeout(helpTimer);helpBusy=false;if(helpWorker){helpWorker.terminate();helpWorker=null;}
+ showcaseMode='anime';showcasePaint();stopGameTimer();hideCompletionNotice();clearCelebration();clearOverlapNotice();helpUsedThisGame=true;historyCountedThisGame=true;
+ anim=null;animationMesh=null;stored.length=0;hasActive=false;rotationCells=[];selectedAxis=null;
+ const grid=showcaseGrids[Math.floor(Math.random()*showcaseGrids.length)];animeTargets=Array.from({length:7},()=>[]);
+ for(let k=0;k<27;k++)animeTargets[Number(grid[k])-1].push([Math.floor(k/3)%3,Math.floor(k/9),2-k%3]);
+ animeOrder=[0,1,2,3,4,5,6];for(let i=6;i>0;i--){const j=Math.floor(Math.random()*(i+1));[animeOrder[i],animeOrder[j]]=[animeOrder[j],animeOrder[i]];}
+ if(midway){
+  for(let i=0;i<2;i++){const index=animeOrder.pop();stored.push({index,cells:animeTargets[index].map(p=>p.slice()),color:blockDefs[index].c});}
+  animeLoad(animeOrder.pop());
+ }else{showcaseRefresh();animeNext();}
+}
+animeButton.onclick=()=>animeStart(false);
+// Capture clicks so only the intended arrow is usable during the demonstration.
+document.addEventListener('click',e=>{if(showcaseMode!=='anime')return;const b=e.target.closest('button');if(b===animeArrow&&animeReady){e.preventDefault();e.stopImmediatePropagation();animeTransfer();return;}if(b&&b.id==='gameStartButton')return;if(b||e.target.closest('svg')){e.preventDefault();e.stopImmediatePropagation();}},true);
+function animeTransfer(){
+ if(!animeReady||animeFlight||!hasActive)return;
+ clearTimeout(animeTimer);animeReady=false;animeArrow.classList.remove('animeBlink427');
+ const layer=document.createElement('canvas');layer.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:1000';document.body.append(layer);
+ animeFlight={layer,mesh:solidMesh(rotationCells),start:performance.now(),duration:1800};
+ rebuildGeometry();updateBuffers();draw();
+ document.getElementById('moveInfo').textContent='アニメ：収納boxへ移動中';
+}
+function animeDrawFlight(now){
+ const f=animeFlight;if(!f)return;
+ const t=Math.min(1,(now-f.start)/f.duration),a=canvas.getBoundingClientRect(),b=storageCanvas.getBoundingClientRect();
+ const w=innerWidth,h=innerHeight,dpr=Math.min(devicePixelRatio||1,2),layer=f.layer;
+ if(layer.width!==Math.round(w*dpr)||layer.height!==Math.round(h*dpr)){layer.width=Math.round(w*dpr);layer.height=Math.round(h*dpr);}
+ const ctx=layer.getContext('2d');ctx.setTransform(dpr,0,0,dpr,0,0);ctx.clearRect(0,0,w,h);
+ const ma=mat(a.width/a.height),mb=mat(b.width/b.height),faces=[];
+ for(let i=0;i<f.mesh.positions.length;i+=9){const points=[];for(let j=0;j<9;j+=3){const p=f.mesh.positions.slice(i+j,i+j+3),u=projectPoint(p,ma,a.width,a.height),v=projectPoint(p,mb,b.width,b.height);points.push([u[0]+a.left,u[1]+a.top,v[0]+b.left,v[1]+b.top,u[2]]);}const c=f.mesh.shades.slice(i,i+3).map(x=>Math.round(Math.min(1,x)*255));faces.push({points,c,z:points.reduce((n,p)=>n+p[4],0)/3});}
+ faces.sort((a,b)=>b.z-a.z);
+ for(let k=6;k>=0;k--){const q=Math.max(0,t-k*.045);if(k&&q===t)continue;const e=q*q*(3-2*q);ctx.globalAlpha=k?(.045+.022*(6-k)):1;for(const face of faces){ctx.beginPath();face.points.forEach((p,i)=>{const x=p[0]+(p[2]-p[0])*e,y=p[1]+(p[3]-p[1])*e;i?ctx.lineTo(x,y):ctx.moveTo(x,y);});ctx.closePath();ctx.fillStyle='rgb('+face.c.join(',')+')';ctx.fill();}}
+ ctx.globalAlpha=1;
+ if(t>=1){layer.remove();animeFlight=null;animeReady=true;placeActive();animeReady=false;if(!hasActive)animeNext();else{animeReady=true;rebuildGeometry();updateBuffers();draw();}}
+}
+// v430: bounded, smooth horizontal and vertical viewing sweeps; pause during comet flight.
+let animeOrbitTime=0;
+function animeViewOffset(t){
+ const rad=Math.PI/180;
+ return [40*rad*Math.sin(2*Math.PI*t/24000),17*rad*Math.sin(2*Math.PI*t/15000)];
+}
+function animeFrame(now){
+ requestAnimationFrame(animeFrame);
+ if(showcaseMode!=='anime'&&!(showcaseMode==='animeDone'&&animeFinish)){animeLast=0;animeOrbitTime=0;return;}
+ if(animeFlight){animeDrawFlight(now);animeLast=now;return;}
+ if(animeLast){
+  const a=animeViewOffset(animeOrbitTime);
+  animeOrbitTime+=Math.max(0,Math.min(100,now-animeLast));
+  const b=animeViewOffset(animeOrbitTime);
+  orbit(b[0]-a[0],b[1]-a[1]);draw();
+ }
+ animeLast=now;
+}
+requestAnimationFrame(animeFrame);
+for(const type of ['pointerdown','keydown','wheel'])document.addEventListener(type,()=>{if(showcaseMode==='animeDone'&&animeFinish){clearTimeout(animeTimer);animeFinish=false;animeLast=0;}},true);
+
+animeStart(true);
+})();
+
 </script></html>
 
-<script>if ('serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(err => console.warn('PWA登録:', err)); }); }</script>
+<script>if (false && 'serviceWorker' in navigator) { window.addEventListener('load', () => { navigator.serviceWorker.register('./sw.js').catch(err => console.warn('PWA登録:', err)); }); }</script>
 
 <style id="v391-history-standalone-style">
 #historyStandalone{max-width:none;width:calc(100% - 24px);margin:20px auto 24px;padding:16px 18px;background:#fff;border:1px solid #cad7e3;border-radius:8px;font-family:system-ui,sans-serif;color:#243442;line-height:1.65;box-sizing:border-box}
@@ -1556,7 +1686,7 @@ window.addEventListener('resize',draw);act('home');})();
 <script id="v391-history-js">
 const PUZZLE_HISTORY_KEY='puzzle8088-history-v391';
 function getPuzzleHistory(){try{const v=JSON.parse(localStorage.getItem(PUZZLE_HISTORY_KEY)||'{}');return v&&typeof v==='object'&&!Array.isArray(v)?v:{};}catch(e){return {};}}
-// v421: elapsed time is stored as hh-mm-ss; compare only valid recorded times.
+// v424 prototype: elapsed time is stored as hh-mm-ss; compare only valid recorded times.
 function elapsedToSeconds(value){
  if(typeof value!=='string'||!/^\d{2,}-[0-5]\d-[0-5]\d$/.test(value))return null;
  const parts=value.split('-').map(Number);
@@ -1571,7 +1701,7 @@ function recordPuzzleCompletion(id,helpUsed,elapsedTime){
  else if(!entry.firstUnaided){entry.firstUnaided=completedAt;if(elapsedTime)entry.firstUnaidedElapsed=elapsedTime;}
  entry.lastCompletedAt=completedAt;
  if(elapsedTime)entry.lastElapsed=elapsedTime;
- // Keep a per-answer personal best. For pre-v421 records, seed from known saved times.
+ // Keep a per-answer personal best. For pre-v424 prototype records, seed from known saved times.
  const recorded=[entry.bestElapsed,entry.firstUnaidedElapsed,entry.lastElapsed,elapsedTime]
   .filter(t=>elapsedToSeconds(t)!==null);
  if(recorded.length)entry.bestElapsed=recorded.reduce((best,t)=>elapsedToSeconds(t)<elapsedToSeconds(best)?t:best);
